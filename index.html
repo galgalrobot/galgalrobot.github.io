@@ -269,7 +269,7 @@
     </div>
     <div class="header-info">
       <h1 class="name">Junhui Kwon <span class="name-ko">권준희</span></h1>
-      <p class="role">Cloud · Infrastructure · Data Engineering</p>
+      <p class="role">Backend · Cloud · Infrastructure · Data Engineering</p>
       <div class="meta">
         <span class="meta-item">
           <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M7.693 1.066a.747.747 0 0 1 .614 0l7.25 3.25a.75.75 0 0 1 0 1.368L13 6.831v2.794c0 1.024-.81 1.749-1.66 2.173-.893.447-2.075.702-3.34.702-.278 0-.55-.012-.816-.036a.75.75 0 0 1 .133-1.494c.22.02.45.03.683.03 1.082 0 2.025-.221 2.67-.543.69-.345.83-.682.83-.832V7.503L8.307 8.934a.747.747 0 0 1-.614 0L4 7.28v1.663c.296.105.575.275.812.512.438.438.688 1.059.688 1.796v3a.75.75 0 0 1-.75.75h-3a.75.75 0 0 1-.75-.75v-3c0-.737.25-1.358.688-1.796.237-.237.516-.407.812-.512V6.606L.443 5.684a.75.75 0 0 1 0-1.368ZM2.583 5 8 7.428 13.416 5 8 2.572ZM2.5 11.25v2.25H4v-2.25c0-.388-.125-.611-.25-.735a.697.697 0 0 0-.5-.203.707.707 0 0 0-.5.203c-.125.124-.25.347-.25.735Z"/></svg>
@@ -281,7 +281,8 @@
         </span>
       </div>
       <p class="bio">
-        서비스가 <strong>멈추지 않고 돌아가게 하는 인프라</strong>와, 그 위에서 <strong>데이터가 흐르게 하는 파이프라인</strong>에 관심이 있습니다.
+        사용자 요청을 안정적으로 처리하는 <strong>백엔드</strong>와, 서비스가 <strong>멈추지 않고 돌아가게 하는 인프라</strong>, 그 위에서 <strong>데이터가 흐르게 하는 파이프라인</strong>에 관심이 있습니다.
+        지금은 <strong>BOAZ 공식 홈페이지 백엔드팀</strong>에서 Spring Boot로 모집·지원·서류 평가 API를 개발하고 있습니다.
         Docker Compose 기반 AIOps 플랫폼에서 관측 스택과 장애 시나리오, 탐지 시간 측정을 맡았고,
         AWS 서버리스·EC2 3-Tier 배포와 Kubernetes 클러스터 운영을 직접 해봤습니다.
       </p>
@@ -329,7 +330,7 @@
       <div class="proj-header">
         <span class="proj-icon">🌿</span>
         <h3 class="proj-name">Leafy AIOps</h3>
-        <span class="badge live">졸업 프로젝트 · 진행 중</span>
+        <span class="badge">졸업 프로젝트 · 2026.03–12 완료</span>
       </div>
       <p class="proj-meta">2인 팀 · 담당: 인프라, 장애 시나리오, 검증기, 자동 복구 에이전트</p>
       <div class="featured-grid">
@@ -354,20 +355,39 @@
 
     <div class="projects">
 
+      <article class="proj" data-project="boaz" tabindex="0" role="button" aria-haspopup="dialog" aria-label="BOAZ 공식 홈페이지 백엔드 자세히 보기">
+        <div class="proj-header">
+          <span class="proj-icon">📊</span>
+          <h3 class="proj-name">BOAZ 공식 홈페이지</h3>
+          <span class="badge live">진행 중</span>
+        </div>
+        <p class="proj-meta">백엔드팀 · 2026.07 –</p>
+        <p class="proj-desc">
+          빅데이터 동아리 BOAZ의 공식 홈페이지 백엔드. 모집 공고·지원서·서류 평가 API를 개발하며,
+          리크루팅 기간 중 핫픽스와 권한 기반 인가를 맡았습니다.
+        </p>
+        <div class="proj-tags">
+          <span class="proj-tag">Java 21</span><span class="proj-tag">Spring Boot</span><span class="proj-tag">MySQL</span><span class="proj-tag">JPA</span><span class="proj-tag">Spring Security</span>
+        </div>
+        <div class="proj-links"><a href="https://www.bigdataboaz.com" target="_blank" rel="noopener">bigdataboaz.com ↗</a></div>
+        <div class="more">자세히 보기 →</div>
+      </article>
+
       <article class="proj" data-project="minegram" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Minegram 자세히 보기">
         <div class="proj-header">
           <span class="proj-icon">⛏️</span>
           <h3 class="proj-name">Minegram</h3>
-          <span class="badge live">진행 중</span>
+          <span class="badge">2026.05–10 완료</span>
         </div>
         <p class="proj-meta">2인 팀 · 풀스택</p>
         <p class="proj-desc">
-          마인크래프트 테마 커뮤니티. DM은 ECDH P-256과 간소화한 Double Ratchet으로 종단간 암호화하고,
-          CI에 Trivy·Semgrep·OWASP ZAP·SBOM 생성을 붙였습니다. 노션 티켓 보드와 GitHub Actions를 연동해 PR 상태를 동기화합니다.
+          <strong>마인크래프트 유저를 위한 소셜 플랫폼.</strong> 위키·게시판으로 정보를 나누고, DM·방명록·일촌으로 유저끼리 관계를 이어가며,
+          마크 MBTI와 캐릭터 꾸미기로 나만의 마이홈을 만듭니다.
         </p>
         <div class="proj-tags">
           <span class="proj-tag">Spring Boot</span><span class="proj-tag">PostgreSQL</span><span class="proj-tag">React · Vite</span><span class="proj-tag">Docker Compose</span><span class="proj-tag">GitHub Actions</span>
         </div>
+        <div class="proj-links"><a href="https://minegram.store" target="_blank" rel="noopener">minegram.store ↗</a></div>
         <div class="more">자세히 보기 →</div>
       </article>
 
@@ -375,7 +395,7 @@
         <div class="proj-header">
           <span class="proj-icon">🟣</span>
           <h3 class="proj-name">PurpleBPF</h3>
-          <span class="badge live">진행 중</span>
+          <span class="badge">2026.07–11 완료</span>
         </div>
         <p class="proj-meta">3인 팀 · PM · 데이터 파이프라인</p>
         <p class="proj-desc">
@@ -469,6 +489,7 @@
         <div>
           <div class="tl-title">BOAZ 빅데이터 연합동아리</div>
           <div class="tl-sub">엔지니어링 부문 · Kubernetes, Kafka, Spark, Airflow</div>
+          <div class="tl-detail">공식 홈페이지 백엔드팀 참여 중 · Spring Boot 리크루팅 API 개발</div>
         </div>
       </div>
       <div class="tl-item">
@@ -523,7 +544,7 @@
   <div class="dlg-body" id="dlg-body"></div>
 </dialog>
 
-<template id="p-aiops" data-title="🌿 Leafy AIOps" data-sub="졸업 프로젝트 · 2인 팀 · 진행 중">
+<template id="p-aiops" data-title="🌿 Leafy AIOps" data-sub="졸업 프로젝트 · 2인 팀 · 2026.03–12 완료">
   <h4>개요</h4>
   <p>장애가 나면 관측 스택이 이상을 잡고, LLM이 원인을 분석해 복구 조치까지 이어가는 AIOps 플랫폼입니다. Docker Compose로 서비스와 관측·분석 계층을 한 번에 띄우고, 장애를 일부러 일으켜 탐지부터 대응까지 걸리는 시간을 측정합니다.</p>
   <h4>동작 흐름</h4>
@@ -547,9 +568,9 @@
   <div class="proj-tags"><span class="proj-tag">Docker Compose</span><span class="proj-tag">Prometheus</span><span class="proj-tag">Loki</span><span class="proj-tag">Grafana</span><span class="proj-tag">Alertmanager</span><span class="proj-tag">Ollama</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Python</span></div>
 </template>
 
-<template id="p-minegram" data-title="⛏️ Minegram" data-sub="2인 팀 · 풀스택 · 진행 중">
+<template id="p-minegram" data-title="⛏️ Minegram" data-sub="2인 팀 · 풀스택 · 2026.05–10 완료">
   <h4>개요</h4>
-  <p>마인크래프트 유저를 위한 커뮤니티 웹앱입니다. 반응형 웹 하나로 PC와 모바일을 모두 지원하고, 게시판·DM·캐릭터 꾸미기·미니홈피형 마이홈을 제공합니다.</p>
+  <p>마인크래프트 유저들이 모여 정보를 나누고 서로 관계를 맺는 <b>소셜 플랫폼</b>입니다. 위키·게시판으로 정보를 공유하고, DM·방명록·일촌으로 유저끼리 소통하며, 캐릭터와 미니룸으로 꾸민 마이홈에서 자신을 보여줍니다. 반응형 웹 하나로 PC와 모바일을 모두 지원합니다.</p>
   <h4>주요 기능</h4>
   <ul>
     <li><b>마크 MBTI</b>: 질문 몇 개로 크리퍼·엔더맨 같은 몹 타입을 정하고, 스킨·모드·시드를 추천</li>
@@ -567,9 +588,12 @@
   </ul>
   <h4>기술</h4>
   <div class="proj-tags"><span class="proj-tag">Spring Boot</span><span class="proj-tag">PostgreSQL</span><span class="proj-tag">React 18</span><span class="proj-tag">Vite</span><span class="proj-tag">Tailwind</span><span class="proj-tag">Docker Compose</span><span class="proj-tag">GitHub Actions</span></div>
+  <div class="dlg-links">
+    <a class="icon-link" href="https://minegram.store" target="_blank" rel="noopener">minegram.store →</a>
+  </div>
 </template>
 
-<template id="p-purplebpf" data-title="🟣 PurpleBPF" data-sub="3인 팀 · PM 겸 개발 · 2026 보안 오픈소스 경진대회 · 진행 중">
+<template id="p-purplebpf" data-title="🟣 PurpleBPF" data-sub="3인 팀 · PM 겸 개발 · 2026 보안 오픈소스 경진대회 · 2026.07–11 완료">
   <h4>개요</h4>
   <p>컨테이너 런타임 탐지 규칙이 실제 공격을 얼마나 잡는지 사람이 일일이 확인하기는 어렵습니다. PurpleBPF는 LLM이 ATT&amp;CK 기반 공격 체인을 만들고, 실제 컨테이너에서 실행한 뒤, Tetragon(eBPF)이 잡았는지를 자동으로 판정합니다. 놓친 기법은 다음 라운드의 공격 대상으로 다시 들어가 탐지 커버리지를 점점 넓히는 퍼플팀 방식의 루프입니다.</p>
   <h4>동작 흐름</h4>
@@ -595,6 +619,23 @@
   </ul>
   <h4>기술</h4>
   <div class="proj-tags"><span class="proj-tag">Tetragon</span><span class="proj-tag">eBPF</span><span class="proj-tag">Neo4j</span><span class="proj-tag">GraphRAG</span><span class="proj-tag">gemma</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Dagster</span><span class="proj-tag">dbt</span><span class="proj-tag">DuckDB</span><span class="proj-tag">Iceberg</span><span class="proj-tag">PostgreSQL</span></div>
+</template>
+
+<template id="p-boaz" data-title="📊 BOAZ 공식 홈페이지" data-sub="백엔드팀 · 2026.07 – 진행 중">
+  <h4>개요</h4>
+  <p>국내 최초 빅데이터 동아리 BOAZ의 공식 홈페이지입니다. 백엔드팀에서 Spring Boot로 모집 공고부터 지원서 제출, 서류 평가, 합격자 승격까지 이어지는 리크루팅 API를 개발하고 있습니다.</p>
+  <h4>내 역할</h4>
+  <ul>
+    <li><b>리크루팅 기간 핫픽스</b>: 서류 평가 화면에서 평가자가 문항 안내와 작성 조건을 볼 수 있도록 답변 조회 응답에 보조 설명·글자 수 제한·표 형식·필수 여부를 추가. 표 정의 파싱이 실패해도 500 대신 null과 경고 로그로 격리하고, dev의 DB 변경을 피해 main에서 핫픽스 브랜치를 분기해 반영</li>
+    <li><b>권한 기반 인가</b>: 모집·평가·승격 관리자 API의 역할·팀 이름 기준 판단을 Permission과 부문 범위 검사(ScopeGuard)로 전환하고, 권한별 허용·거부를 확인하는 권한 그리드 테스트 작성</li>
+    <li><b>재지원 오류 수정 (리뷰 중)</b>: 지원서 UNIQUE가 사용자 단독이라 이전 공고 지원서가 있으면 새 공고 제출이 500이 나던 문제를 (사용자, 공고) UNIQUE로 바꿔 해결하고 Flyway로 마이그레이션</li>
+  </ul>
+  <h4>기술</h4>
+  <div class="proj-tags"><span class="proj-tag">Java 21</span><span class="proj-tag">Spring Boot 3</span><span class="proj-tag">MySQL</span><span class="proj-tag">Spring Data JPA</span><span class="proj-tag">Spring Security</span><span class="proj-tag">Flyway</span><span class="proj-tag">JUnit 5</span><span class="proj-tag">Testcontainers</span></div>
+  <div class="dlg-links">
+    <a class="icon-link" href="https://www.bigdataboaz.com" target="_blank" rel="noopener">bigdataboaz.com →</a>
+    <a class="icon-link" href="https://github.com/BOAZ-website/backend" target="_blank" rel="noopener">repo →</a>
+  </div>
 </template>
 
 <template id="p-leafy" data-title="🪴 Leafy" data-sub="팀 프로젝트 · 백엔드">
