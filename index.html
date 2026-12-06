@@ -152,7 +152,7 @@
     .term-body .hl { color: var(--accent); }
     .term-body .caret { display: inline-block; width: 8px; height: 15px; background: var(--text2); vertical-align: -2px; animation: blink 1s steps(1) infinite; }
 
-    .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding-bottom: 3.5rem; }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding-bottom: 3.5rem; }
     .hs { border: 1px solid var(--border); background: rgba(22,27,34,.6); border-radius: 10px; padding: 14px 16px; }
     .hs-val { font-family: var(--mono); font-size: 26px; font-weight: 600; line-height: 1.2; }
     .hs-label { font-size: 12px; color: var(--text3); margin-top: 2px; }
@@ -371,7 +371,7 @@
     /* ---------- responsive ---------- */
     @media (max-width: 900px) {
       .hero { grid-template-columns: 1fr; gap: 2.2rem; padding-top: 3rem; }
-      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .hero-stats { grid-template-columns: repeat(3, 1fr); }
       .kcerts { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 680px) {
@@ -468,7 +468,6 @@
     <div class="hs reveal" style="--d:0s"><div class="hs-val" data-count="8">8</div><div class="hs-label">Projects</div></div>
     <div class="hs reveal" style="--d:.06s"><div class="hs-val" data-count="7">7</div><div class="hs-label">Certifications</div></div>
     <div class="hs reveal" style="--d:.12s"><div class="hs-val" data-count="3">3</div><div class="hs-label">AWS Certified</div></div>
-    <div class="hs reveal" style="--d:.18s"><div class="hs-val" data-count="9">9</div><div class="hs-label">AIOps 장애 시나리오</div></div>
   </div>
 
   <!-- ===== Tech Stack ===== -->
