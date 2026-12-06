@@ -564,7 +564,7 @@
         <span class="proj-tag">Docker Compose</span><span class="proj-tag">Prometheus</span><span class="proj-tag">Loki</span><span class="proj-tag">Grafana</span><span class="proj-tag">Fluentd</span><span class="proj-tag">Zeek</span><span class="proj-tag">Ollama · Llama 3.1</span><span class="proj-tag">FastAPI</span>
       </div>
       <div class="p-foot">
-        <div class="p-links"><a href="https://github.com/Leafy-AIOps/graduation-project" target="_blank" rel="noopener">repo ↗</a></div>
+        <div class="p-links"><a href="https://github.com/Leafy-AIOps/graduation-project" target="_blank" rel="noopener">repo ↗</a><a href="https://github.com/Leafy-AIOps" target="_blank" rel="noopener">org ↗</a></div>
         <span class="more">자세히 보기 →</span>
       </div>
     </article>
@@ -654,14 +654,15 @@
 
       <article class="proj spot reveal" data-project="rental" tabindex="0" role="button" aria-haspopup="dialog" aria-label="물품 대여 서비스 자세히 보기">
         <div class="p-top">
-          <div class="logo emoji">📦</div>
-          <div><h3 class="p-name">물품 대여 서비스</h3><p class="p-meta">전공기초프로젝트 · 팀</p></div>
+          <div class="logo"><img src="assets/logos/rental.svg" alt="KU Basic Project 로고" /></div>
+          <div><h3 class="p-name">물품 대여 서비스</h3><p class="p-meta">전공기초프로젝트 · B02팀</p></div>
         </div>
         <p class="p-desc">
-          Java CLI 물품 대여 관리 시스템. MVC 계층으로 설계하고 가상 시간·연체 페널티·예약 관리를 구현했습니다.
+          <strong>데이터베이스 없이 텍스트 파일만으로 동작하는</strong> 콘솔 기반 물품 대여·예약·연장·반납 관리 프로그램.
+          예약 우선순위 점수, 회차별 연장 감소, 누적 연체 페널티를 구현했습니다.
         </p>
-        <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">MVC</span><span class="proj-tag">CLI</span></div>
-        <div class="p-foot"><div class="p-links"></div><span class="more">자세히 →</span></div>
+        <div class="proj-tags"><span class="proj-tag">Java 17</span><span class="proj-tag">MVC + Layered</span><span class="proj-tag">TSV File I/O</span><span class="proj-tag">CLI</span></div>
+        <div class="p-foot"><div class="p-links"><a href="https://github.com/KU-basic-project/basic_project" target="_blank" rel="noopener">repo ↗</a><a href="https://github.com/KU-basic-project" target="_blank" rel="noopener">org ↗</a></div><span class="more">자세히 →</span></div>
       </article>
 
     </div>
@@ -826,7 +827,7 @@
   </div>
   <h4>기술</h4>
   <div class="proj-tags"><span class="proj-tag">Python · FastAPI</span><span class="proj-tag">Docker Compose</span><span class="proj-tag">Fluentd</span><span class="proj-tag">Loki</span><span class="proj-tag">Prometheus</span><span class="proj-tag">Alertmanager</span><span class="proj-tag">Grafana</span><span class="proj-tag">Zeek</span><span class="proj-tag">Ollama</span><span class="proj-tag">Tailscale</span><span class="proj-tag">Slack</span></div>
-  <div class="dlg-links"><a class="btn" href="https://github.com/Leafy-AIOps/graduation-project" target="_blank" rel="noopener">repo ↗</a></div>
+  <div class="dlg-links"><a class="btn" href="https://github.com/Leafy-AIOps/graduation-project" target="_blank" rel="noopener">repo ↗</a><a class="btn" href="https://github.com/Leafy-AIOps" target="_blank" rel="noopener">org ↗</a></div>
 </template>
 
 <template id="p-purplebpf" data-title="PurpleBPF" data-sub="3인 팀 · PM 겸 개발 · 2026 보안 오픈소스 경진대회 · 2026.07–11">
@@ -959,17 +960,22 @@
   <div class="dlg-links"><a class="btn" href="https://github.com/pirogramming/Laundry-Manager" target="_blank" rel="noopener">repo ↗</a></div>
 </template>
 
-<template id="p-rental" data-title="물품 대여 서비스" data-sub="전공기초프로젝트 · 팀">
+<template id="p-rental" data-title="물품 대여 서비스" data-sub="건국대 전공기초프로젝트 · B02팀">
   <h4>개요</h4>
-  <p>콘솔에서 동작하는 물품 대여 관리 시스템입니다. 대여·반납·예약 흐름과 연체 페널티를 다룹니다.</p>
+  <p>데이터베이스 없이 <b>텍스트 파일만으로 동작하는</b> 콘솔 기반 물품 대여·예약·연장·반납 관리 프로그램입니다. MVC와 계층형 구조로 나누고, TSV 파일로 데이터를 영속화합니다.</p>
   <h4>주요 기능</h4>
   <ul>
-    <li>가상 시간을 두고 대여 기간과 연체를 시뮬레이션</li>
-    <li>연체 페널티와 예약 관리</li>
-    <li>Model·View·Controller 계층으로 나눈 구조</li>
+    <li><b>인증</b>: 회원가입·로그인, Role(관리자 / 일반) 기반 메뉴 분기</li>
+    <li><b>대여</b>: 물품별 대여 기간으로 반납 예정일 자동 계산, 1인 최대 3건</li>
+    <li><b>예약</b>: 대여 중인 물품 예약(최대 3건), 대기일·중복 예약·페널티를 반영한 우선순위 점수</li>
+    <li><b>연장</b>: 최대 3회, 회차별 연장 가능 일수 감소(50% → 25% → 12.5%), 대기 예약자 보호</li>
+    <li><b>연체 페널티</b>: 연체일 × 누적 연체 가중치(1 → 2 → 3배)만큼 이용 제한</li>
+    <li><b>무결성 검사</b>: 실행 시 데이터 파일의 형식·ID 중복·참조 무결성 검사</li>
+    <li><b>가상 날짜</b>: <code>vtime</code> 명령으로 날짜를 앞당겨 연체·연장 시나리오 시연</li>
   </ul>
   <h4>기술</h4>
-  <div class="proj-tags"><span class="proj-tag">Java</span><span class="proj-tag">MVC</span><span class="proj-tag">CLI</span></div>
+  <div class="proj-tags"><span class="proj-tag">Java 17</span><span class="proj-tag">MVC + Layered</span><span class="proj-tag">TSV File I/O</span><span class="proj-tag">Console CLI</span></div>
+  <div class="dlg-links"><a class="btn" href="https://github.com/KU-basic-project/basic_project" target="_blank" rel="noopener">repo ↗</a><a class="btn" href="https://github.com/KU-basic-project" target="_blank" rel="noopener">org ↗</a></div>
 </template>
 
 <script>

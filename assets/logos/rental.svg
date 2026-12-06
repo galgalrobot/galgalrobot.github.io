@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f7c47"/>
+      <stop offset="1" stop-color="#163d24"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e3f3e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- subtle grid dots -->
+  <g fill="#ffffff" opacity="0.06">
+    <circle cx="96" cy="96" r="6"/><circle cx="160" cy="96" r="6"/><circle cx="352" cy="96" r="6"/><circle cx="416" cy="96" r="6"/>
+    <circle cx="96" cy="416" r="6"/><circle cx="416" cy="416" r="6"/>
+  </g>
+  <!-- isometric box -->
+  <g stroke-linejoin="round">
+    <!-- top face -->
+    <path d="M256 92 L412 170 L256 248 L100 170 Z" fill="url(#top)"/>
+    <!-- left face -->
+    <path d="M100 170 L256 248 L256 424 L100 346 Z" fill="#cfe9d7"/>
+    <!-- right face -->
+    <path d="M412 170 L256 248 L256 424 L412 346 Z" fill="#a8d8b6"/>
+    <!-- tape -->
+    <path d="M178 131 L334 209 L334 252 L178 174 Z" fill="#8fd19e" opacity="0.9"/>
+      </g>
+  <!-- terminal prompt on right face -->
+  <g>
+    <path d="M296 262 L330 286 L296 310" fill="none" stroke="#163d24" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M346 302 L378 286" fill="none" stroke="#163d24" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <!-- tag on left face -->
+  <g transform="matrix(1,0.5,0,1,100,170)">
+    <rect x="34" y="84" width="88" height="56" rx="10" fill="#ffffff" opacity="0.9"/>
+    <rect x="48" y="100" width="56" height="8" rx="4" fill="#2f7c47"/>
+    <rect x="48" y="116" width="38" height="8" rx="4" fill="#8fd19e"/>
+  </g>
+</svg>
